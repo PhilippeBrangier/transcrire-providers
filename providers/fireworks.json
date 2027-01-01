@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "id": "fireworks",
+  "name": "Fireworks AI",
+  "description": "API Fireworks AI (modèles ouverts et vision).",
+  "icon": "icons/fireworks.png",
+  "website_url": "https://fireworks.ai/",
+  "api_keys_url": "https://fireworks.ai/account/api-keys",
+  "docs_url": "https://docs.fireworks.ai/",
+  "driver": "openai_compatible",
+  "base_url": "https://api.fireworks.ai/inference/v1",
+  "endpoints": {
+    "chat": "/chat/completions",
+    "models": "/models"
+  },
+  "auth": {
+    "header": "Authorization",
+    "prefix": "Bearer ",
+    "multiple_keys": true
+  },
+  "headers": {},
+  "capabilities": {
+    "vision": true,
+    "json_mode": true,
+    "json_schema": false,
+    "reasoning": true
+  },
+  "models": [
+    {
+      "id": "accounts/fireworks/models/llama-v3p2-90b-vision-instruct",
+      "label": "accounts/fireworks/models/llama-v3p2-90b-vision-instruct"
+    },
+    {
+      "id": "accounts/fireworks/models/qwen2p5-vl-72b-instruct",
+      "label": "accounts/fireworks/models/qwen2p5-vl-72b-instruct"
+    },
+    {
+      "id": "accounts/fireworks/models/llama4-scout-instruct-basic",
+      "label": "accounts/fireworks/models/llama4-scout-instruct-basic"
+    }
+  ],
+  "default_models": {
+    "batch": "accounts/fireworks/models/llama4-scout-instruct-basic",
+    "recent": "accounts/fireworks/models/llama4-scout-instruct-basic",
+    "paleo": "accounts/fireworks/models/qwen2p5-vl-72b-instruct",
+    "form": "accounts/fireworks/models/llama4-scout-instruct-basic",
+    "etranger": "accounts/fireworks/models/qwen2p5-vl-72b-instruct",
+    "traduction": "accounts/fireworks/models/llama4-scout-instruct-basic"
+  },
+  "options": {
+    "max_tokens_field": "max_tokens",
+    "default_max_tokens": 16384,
+    "fallback_without_options": true,
+    "reasoning_parameter": "reasoning_effort"
+  },
+  "icon_source_url": "https://fireworks.ai/favicon.ico",
+  "icon_terms_url": "https://fireworks.ai/"
+}

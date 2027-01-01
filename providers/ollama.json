@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "ollama",
+  "name": "Ollama",
+  "description": "Serveur IA local Ollama.",
+  "icon": "icons/ollama.png",
+  "website_url": "https://ollama.com/",
+  "docs_url": "https://docs.ollama.com/",
+  "driver": "ollama",
+  "base_url": "http://localhost:11434",
+  "auth": {
+    "none": true
+  },
+  "capabilities": {
+    "vision": true,
+    "json_mode": true,
+    "json_schema": true,
+    "reasoning": false
+  },
+  "models": [
+    {
+      "id": "gemma3:4b",
+      "label": "gemma3:4b"
+    },
+    {
+      "id": "llava",
+      "label": "llava"
+    }
+  ],
+  "default_models": {
+    "batch": "gemma3:4b",
+    "recent": "gemma3:4b",
+    "paleo": "gemma3:4b",
+    "form": "gemma3:4b",
+    "etranger": "gemma3:4b",
+    "traduction": "gemma3:4b"
+  },
+  "icon_source_url": "https://ollama.com/public/icon-16x16.png",
+  "icon_terms_url": "https://ollama.com/"
+}

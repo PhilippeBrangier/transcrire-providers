@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "id": "scaleway",
+  "name": "Scaleway Generative APIs",
+  "description": "API générative Scaleway (modèles ouverts).",
+  "icon": "icons/scaleway.svg",
+  "website_url": "https://www.scaleway.com/en/generative-apis/",
+  "api_keys_url": "https://console.scaleway.com/iam/api-keys",
+  "docs_url": "https://www.scaleway.com/en/docs/generative-apis/",
+  "driver": "openai_compatible",
+  "base_url": "https://api.scaleway.ai/v1",
+  "endpoints": {
+    "chat": "/chat/completions",
+    "models": "/models"
+  },
+  "auth": {
+    "header": "Authorization",
+    "prefix": "Bearer ",
+    "multiple_keys": true
+  },
+  "headers": {},
+  "capabilities": {
+    "vision": true,
+    "json_mode": true,
+    "json_schema": false,
+    "reasoning": true
+  },
+  "models": [
+    {
+      "id": "gemma-3-27b-it",
+      "label": "gemma-3-27b-it"
+    },
+    {
+      "id": "pixtral-12b-2409",
+      "label": "pixtral-12b-2409"
+    },
+    {
+      "id": "llama-3.3-70b-instruct",
+      "label": "llama-3.3-70b-instruct"
+    }
+  ],
+  "default_models": {
+    "batch": "gemma-3-27b-it",
+    "recent": "gemma-3-27b-it",
+    "paleo": "pixtral-12b-2409",
+    "form": "gemma-3-27b-it",
+    "etranger": "pixtral-12b-2409",
+    "traduction": "gemma-3-27b-it"
+  },
+  "options": {
+    "max_tokens_field": "max_tokens",
+    "default_max_tokens": 16384,
+    "fallback_without_options": true,
+    "reasoning_parameter": "reasoning_effort"
+  },
+  "icon_source_url": "https://www.scaleway.com/favicon/website/favicon.svg",
+  "icon_terms_url": "https://www.scaleway.com/"
+}

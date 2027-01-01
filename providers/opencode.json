@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "id": "opencode",
+  "name": "OpenCode",
+  "description": "API OpenCode compatible OpenAI Chat Completions.",
+  "icon": "icons/opencode.png",
+  "website_url": "https://opencode.ai/",
+  "api_keys_url": "https://opencode.ai/",
+  "docs_url": "https://opencode.ai/docs/",
+  "driver": "openai_compatible",
+  "base_url": "https://opencode.ai/inference/go",
+  "endpoints": {
+    "chat": "/openai/v1/chat/completions",
+    "models": "/v1/models"
+  },
+  "auth": {
+    "header": "Authorization",
+    "prefix": "Bearer ",
+    "multiple_keys": false
+  },
+  "capabilities": {
+    "vision": true,
+    "json_mode": true,
+    "json_schema": true,
+    "reasoning": true
+  },
+  "models": [
+    {
+      "id": "deepseek-v4.1-flash",
+      "label": "deepseek-v4.1-flash"
+    },
+    {
+      "id": "gemini-4-argon",
+      "label": "gemini-4-argon"
+    },
+    {
+      "id": "qwen3.8-flash",
+      "label": "qwen3.8-flash"
+    }
+  ],
+  "default_models": {
+    "batch": "deepseek-v4.1-flash",
+    "recent": "deepseek-v4.1-flash",
+    "paleo": "gemini-4-argon",
+    "form": "qwen3.8-flash",
+    "etranger": "gemini-4-argon",
+    "traduction": "deepseek-v4.1-flash"
+  },
+  "options": {
+    "reasoning_parameter": "reasoning_effort"
+  },
+  "icon_source_url": "https://opencode.ai/favicon-96x96-v3.png",
+  "icon_terms_url": "https://opencode.ai/"
+}

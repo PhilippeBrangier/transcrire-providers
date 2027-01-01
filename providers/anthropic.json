@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "id": "anthropic",
+  "name": "Anthropic",
+  "description": "API Anthropic Claude (Messages).",
+  "icon": "icons/anthropic.png",
+  "website_url": "https://www.anthropic.com/",
+  "api_keys_url": "https://console.anthropic.com/settings/keys",
+  "docs_url": "https://docs.anthropic.com/",
+  "driver": "anthropic",
+  "base_url": "https://api.anthropic.com/v1",
+  "endpoints": {
+    "chat": "/messages",
+    "models": "/models"
+  },
+  "auth": {
+    "header": "x-api-key",
+    "prefix": "",
+    "multiple_keys": true
+  },
+  "headers": {
+    "anthropic-version": "2023-06-01"
+  },
+  "capabilities": {
+    "vision": true,
+    "json_mode": false,
+    "json_schema": false,
+    "reasoning": true
+  },
+  "models": [
+    {
+      "id": "claude-sonnet-4-5",
+      "label": "claude-sonnet-4-5"
+    },
+    {
+      "id": "claude-opus-4-1",
+      "label": "claude-opus-4-1"
+    },
+    {
+      "id": "claude-haiku-4-5",
+      "label": "claude-haiku-4-5"
+    }
+  ],
+  "default_models": {
+    "batch": "claude-haiku-4-5",
+    "recent": "claude-haiku-4-5",
+    "paleo": "claude-sonnet-4-5",
+    "form": "claude-haiku-4-5",
+    "etranger": "claude-sonnet-4-5",
+    "traduction": "claude-haiku-4-5"
+  },
+  "options": {
+    "default_max_tokens": 16384
+  },
+  "icon_source_url": "https://www.anthropic.com/favicon.ico",
+  "icon_terms_url": "https://www.anthropic.com/"
+}

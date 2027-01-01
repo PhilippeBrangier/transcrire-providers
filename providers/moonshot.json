@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "id": "moonshot",
+  "name": "Moonshot AI / Kimi",
+  "description": "API Moonshot AI (modèles Kimi).",
+  "icon": "icons/moonshot.png",
+  "website_url": "https://www.moonshot.ai/",
+  "api_keys_url": "https://platform.moonshot.ai/console/api-keys",
+  "docs_url": "https://platform.moonshot.ai/docs",
+  "driver": "openai_compatible",
+  "base_url": "https://api.moonshot.ai/v1",
+  "endpoints": {
+    "chat": "/chat/completions",
+    "models": "/models"
+  },
+  "auth": {
+    "header": "Authorization",
+    "prefix": "Bearer ",
+    "multiple_keys": true
+  },
+  "headers": {},
+  "capabilities": {
+    "vision": true,
+    "json_mode": true,
+    "json_schema": false,
+    "reasoning": true
+  },
+  "models": [
+    {
+      "id": "kimi-k2-0905-preview",
+      "label": "kimi-k2-0905-preview"
+    },
+    {
+      "id": "moonshot-v1-128k-vision-preview",
+      "label": "moonshot-v1-128k-vision-preview"
+    },
+    {
+      "id": "moonshot-v1-32k",
+      "label": "moonshot-v1-32k"
+    }
+  ],
+  "default_models": {
+    "batch": "kimi-k2-0905-preview",
+    "recent": "kimi-k2-0905-preview",
+    "paleo": "moonshot-v1-128k-vision-preview",
+    "form": "kimi-k2-0905-preview",
+    "etranger": "moonshot-v1-128k-vision-preview",
+    "traduction": "kimi-k2-0905-preview"
+  },
+  "options": {
+    "max_tokens_field": "max_tokens",
+    "default_max_tokens": 16384,
+    "fallback_without_options": true,
+    "reasoning_parameter": "reasoning_effort"
+  },
+  "icon_source_url": "https://statics.kimi.ai/moonshot-ai/favicon.ico",
+  "icon_terms_url": "https://www.moonshot.ai/"
+}

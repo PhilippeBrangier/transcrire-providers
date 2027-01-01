@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "id": "ovhcloud",
+  "name": "OVHcloud AI Endpoints",
+  "description": "AI Endpoints OVHcloud (compatible OpenAI).",
+  "icon": "icons/ovhcloud.png",
+  "website_url": "https://www.ovhcloud.com/en/public-cloud/ai-endpoints/",
+  "api_keys_url": "https://www.ovhcloud.com/en/public-cloud/ai-endpoints/",
+  "docs_url": "https://help.ovhcloud.com/csm/en-public-cloud-ai-endpoints",
+  "driver": "openai_compatible",
+  "base_url": "https://oai.endpoints.kepler.ai.cloud.ovh.net/v1",
+  "endpoints": {
+    "chat": "/chat/completions",
+    "models": "/models"
+  },
+  "auth": {
+    "header": "Authorization",
+    "prefix": "Bearer ",
+    "multiple_keys": true
+  },
+  "headers": {},
+  "capabilities": {
+    "vision": true,
+    "json_mode": true,
+    "json_schema": false,
+    "reasoning": true
+  },
+  "models": [
+    {
+      "id": "Qwen2.5-VL-72B-Instruct",
+      "label": "Qwen2.5-VL-72B-Instruct"
+    },
+    {
+      "id": "Llama-3.3-70B-Instruct",
+      "label": "Llama-3.3-70B-Instruct"
+    },
+    {
+      "id": "Mistral-Nemo-Instruct-2407",
+      "label": "Mistral-Nemo-Instruct-2407"
+    }
+  ],
+  "default_models": {
+    "batch": "Llama-3.3-70B-Instruct",
+    "recent": "Llama-3.3-70B-Instruct",
+    "paleo": "Qwen2.5-VL-72B-Instruct",
+    "form": "Llama-3.3-70B-Instruct",
+    "etranger": "Qwen2.5-VL-72B-Instruct",
+    "traduction": "Llama-3.3-70B-Instruct"
+  },
+  "options": {
+    "max_tokens_field": "max_tokens",
+    "default_max_tokens": 16384,
+    "fallback_without_options": true,
+    "reasoning_parameter": "reasoning_effort"
+  },
+  "icon_source_url": "https://www.ovhcloud.com/favicon.ico",
+  "icon_terms_url": "https://www.ovhcloud.com/en/public-cloud/ai-endpoints/"
+}

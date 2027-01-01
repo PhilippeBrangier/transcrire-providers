@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "id": "openai",
+  "name": "OpenAI",
+  "description": "API OpenAI (modèles GPT et vision).",
+  "icon": "icons/openai.png",
+  "website_url": "https://openai.com/",
+  "api_keys_url": "https://platform.openai.com/api-keys",
+  "docs_url": "https://platform.openai.com/docs",
+  "driver": "openai_compatible",
+  "base_url": "https://api.openai.com/v1",
+  "endpoints": {
+    "chat": "/chat/completions",
+    "models": "/models"
+  },
+  "auth": {
+    "header": "Authorization",
+    "prefix": "Bearer ",
+    "multiple_keys": true
+  },
+  "headers": {},
+  "capabilities": {
+    "vision": true,
+    "json_mode": true,
+    "json_schema": true,
+    "reasoning": true
+  },
+  "models": [
+    {
+      "id": "gpt-4.1",
+      "label": "gpt-4.1"
+    },
+    {
+      "id": "gpt-4.1-mini",
+      "label": "gpt-4.1-mini"
+    },
+    {
+      "id": "o4-mini",
+      "label": "o4-mini"
+    }
+  ],
+  "default_models": {
+    "batch": "gpt-4.1-mini",
+    "recent": "gpt-4.1-mini",
+    "paleo": "gpt-4.1",
+    "form": "gpt-4.1-mini",
+    "etranger": "gpt-4.1",
+    "traduction": "gpt-4.1-mini"
+  },
+  "options": {
+    "max_tokens_field": "max_tokens",
+    "default_max_tokens": 32768,
+    "fallback_without_options": true,
+    "reasoning_parameter": "reasoning_effort"
+  },
+  "icon_source_url": "https://openai.com/favicon.ico?favicon.1ui9v3a-0dgo4.ico",
+  "icon_terms_url": "https://openai.com/"
+}

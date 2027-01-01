@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "id": "mistral",
+  "name": "Mistral AI",
+  "description": "API Mistral AI (modèles Mistral et Pixtral).",
+  "icon": "icons/mistral.png",
+  "website_url": "https://mistral.ai/",
+  "api_keys_url": "https://console.mistral.ai/api-keys",
+  "docs_url": "https://docs.mistral.ai/",
+  "driver": "openai_compatible",
+  "base_url": "https://api.mistral.ai/v1",
+  "endpoints": {
+    "chat": "/chat/completions",
+    "models": "/models"
+  },
+  "auth": {
+    "header": "Authorization",
+    "prefix": "Bearer ",
+    "multiple_keys": true
+  },
+  "headers": {},
+  "capabilities": {
+    "vision": true,
+    "json_mode": true,
+    "json_schema": false,
+    "reasoning": true
+  },
+  "models": [
+    {
+      "id": "mistral-large-latest",
+      "label": "mistral-large-latest"
+    },
+    {
+      "id": "mistral-small-latest",
+      "label": "mistral-small-latest"
+    },
+    {
+      "id": "pixtral-large-latest",
+      "label": "pixtral-large-latest"
+    }
+  ],
+  "default_models": {
+    "batch": "mistral-small-latest",
+    "recent": "mistral-small-latest",
+    "paleo": "pixtral-large-latest",
+    "form": "mistral-small-latest",
+    "etranger": "pixtral-large-latest",
+    "traduction": "mistral-small-latest"
+  },
+  "options": {
+    "max_tokens_field": "max_tokens",
+    "default_max_tokens": 16384,
+    "fallback_without_options": true,
+    "reasoning_parameter": "reasoning_effort"
+  },
+  "icon_source_url": "https://mistral.ai/favicon.ico",
+  "icon_terms_url": "https://mistral.ai/"
+}

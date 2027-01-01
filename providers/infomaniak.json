@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "id": "infomaniak",
+  "name": "Infomaniak AI Services",
+  "description": "Services IA Infomaniak (base compatible OpenAI, URL à adapter au produit).",
+  "icon": "icons/infomaniak.png",
+  "website_url": "https://www.infomaniak.com/en/hosting/ai-services",
+  "api_keys_url": "https://manager.infomaniak.com/v3/ng/ai-services",
+  "docs_url": "https://developer.infomaniak.com/docs/api",
+  "driver": "openai_compatible",
+  "base_url": "https://api.infomaniak.com/1/ai",
+  "endpoints": {
+    "chat": "/chat/completions",
+    "models": "/models"
+  },
+  "auth": {
+    "header": "Authorization",
+    "prefix": "Bearer ",
+    "multiple_keys": true
+  },
+  "headers": {},
+  "capabilities": {
+    "vision": false,
+    "json_mode": true,
+    "json_schema": false,
+    "reasoning": true
+  },
+  "models": [
+    {
+      "id": "llama-3.3-70b-instruct",
+      "label": "llama-3.3-70b-instruct"
+    },
+    {
+      "id": "mistral-small-3-2-24b-instruct-2506",
+      "label": "mistral-small-3-2-24b-instruct-2506"
+    }
+  ],
+  "default_models": {
+    "batch": "llama-3.3-70b-instruct",
+    "recent": "llama-3.3-70b-instruct",
+    "paleo": "llama-3.3-70b-instruct",
+    "form": "llama-3.3-70b-instruct",
+    "etranger": "llama-3.3-70b-instruct",
+    "traduction": "llama-3.3-70b-instruct"
+  },
+  "options": {
+    "max_tokens_field": "max_tokens",
+    "default_max_tokens": 8192,
+    "fallback_without_options": true,
+    "reasoning_parameter": "reasoning_effort"
+  },
+  "icon_source_url": "https://www.infomaniak.com/ico/favicon.ico",
+  "icon_terms_url": "https://www.infomaniak.com/en/hosting/ai-services"
+}

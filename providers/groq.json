@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "id": "groq",
+  "name": "Groq",
+  "description": "Inférence rapide Groq (modèles ouverts).",
+  "icon": "icons/groq.png",
+  "website_url": "https://groq.com/",
+  "api_keys_url": "https://console.groq.com/keys",
+  "docs_url": "https://console.groq.com/docs",
+  "driver": "openai_compatible",
+  "base_url": "https://api.groq.com/openai/v1",
+  "endpoints": {
+    "chat": "/chat/completions",
+    "models": "/models"
+  },
+  "auth": {
+    "header": "Authorization",
+    "prefix": "Bearer ",
+    "multiple_keys": true
+  },
+  "headers": {},
+  "capabilities": {
+    "vision": true,
+    "json_mode": true,
+    "json_schema": false,
+    "reasoning": true
+  },
+  "models": [
+    {
+      "id": "llama-3.3-70b-versatile",
+      "label": "llama-3.3-70b-versatile"
+    },
+    {
+      "id": "llama-3.2-90b-vision-preview",
+      "label": "llama-3.2-90b-vision-preview"
+    },
+    {
+      "id": "meta-llama/llama-4-scout-17b-16e-instruct",
+      "label": "meta-llama/llama-4-scout-17b-16e-instruct"
+    }
+  ],
+  "default_models": {
+    "batch": "llama-3.3-70b-versatile",
+    "recent": "llama-3.3-70b-versatile",
+    "paleo": "meta-llama/llama-4-scout-17b-16e-instruct",
+    "form": "llama-3.3-70b-versatile",
+    "etranger": "meta-llama/llama-4-scout-17b-16e-instruct",
+    "traduction": "llama-3.3-70b-versatile"
+  },
+  "options": {
+    "max_tokens_field": "max_tokens",
+    "default_max_tokens": 16384,
+    "fallback_without_options": true,
+    "reasoning_parameter": "reasoning_effort"
+  },
+  "icon_source_url": "https://groq.com/favicon.ico",
+  "icon_terms_url": "https://groq.com/"
+}

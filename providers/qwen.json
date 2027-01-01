@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "id": "qwen",
+  "name": "Alibaba Qwen / DashScope",
+  "description": "DashScope en mode compatible OpenAI (Qwen, Qwen-VL).",
+  "icon": "icons/qwen.png",
+  "website_url": "https://www.alibabacloud.com/en/product/modelstudio",
+  "api_keys_url": "https://dashscope.console.aliyun.com/apiKey",
+  "docs_url": "https://www.alibabacloud.com/help/en/model-studio/",
+  "driver": "openai_compatible",
+  "base_url": "https://dashscope-intl.aliyuncs.com/compatible-mode/v1",
+  "endpoints": {
+    "chat": "/chat/completions",
+    "models": "/models"
+  },
+  "auth": {
+    "header": "Authorization",
+    "prefix": "Bearer ",
+    "multiple_keys": true
+  },
+  "headers": {},
+  "capabilities": {
+    "vision": true,
+    "json_mode": true,
+    "json_schema": false,
+    "reasoning": true
+  },
+  "models": [
+    {
+      "id": "qwen-vl-max",
+      "label": "qwen-vl-max"
+    },
+    {
+      "id": "qwen-vl-plus",
+      "label": "qwen-vl-plus"
+    },
+    {
+      "id": "qwen-max",
+      "label": "qwen-max"
+    },
+    {
+      "id": "qwen-plus",
+      "label": "qwen-plus"
+    }
+  ],
+  "default_models": {
+    "batch": "qwen-plus",
+    "recent": "qwen-plus",
+    "paleo": "qwen-vl-max",
+    "form": "qwen-plus",
+    "etranger": "qwen-vl-max",
+    "traduction": "qwen-plus"
+  },
+  "options": {
+    "max_tokens_field": "max_tokens",
+    "default_max_tokens": 16384,
+    "fallback_without_options": true,
+    "reasoning_parameter": "reasoning_effort"
+  },
+  "icon_source_url": "https://img.alicdn.com/tfs/TB1_ZXuNcfpK1RjSZFOXXa6nFXa-32-32.ico",
+  "icon_terms_url": "https://www.alibabacloud.com/en/product/modelstudio"
+}

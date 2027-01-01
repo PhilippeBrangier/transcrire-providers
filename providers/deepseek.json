@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "id": "deepseek",
+  "name": "DeepSeek",
+  "description": "API DeepSeek (modèles de texte et raisonnement).",
+  "icon": "icons/deepseek.png",
+  "website_url": "https://www.deepseek.com/",
+  "api_keys_url": "https://platform.deepseek.com/api_keys",
+  "docs_url": "https://api-docs.deepseek.com/",
+  "driver": "openai_compatible",
+  "base_url": "https://api.deepseek.com/v1",
+  "endpoints": {
+    "chat": "/chat/completions",
+    "models": "/models"
+  },
+  "auth": {
+    "header": "Authorization",
+    "prefix": "Bearer ",
+    "multiple_keys": true
+  },
+  "headers": {},
+  "capabilities": {
+    "vision": false,
+    "json_mode": true,
+    "json_schema": false,
+    "reasoning": true
+  },
+  "models": [
+    {
+      "id": "deepseek-chat",
+      "label": "deepseek-chat"
+    },
+    {
+      "id": "deepseek-reasoner",
+      "label": "deepseek-reasoner"
+    }
+  ],
+  "default_models": {
+    "batch": "deepseek-chat",
+    "recent": "deepseek-chat",
+    "paleo": "deepseek-chat",
+    "form": "deepseek-chat",
+    "etranger": "deepseek-chat",
+    "traduction": "deepseek-chat"
+  },
+  "options": {
+    "max_tokens_field": "max_tokens",
+    "default_max_tokens": 16384,
+    "fallback_without_options": true,
+    "reasoning_parameter": "reasoning_effort"
+  },
+  "icon_source_url": "https://www.deepseek.com/favicon.ico",
+  "icon_terms_url": "https://www.deepseek.com/"
+}

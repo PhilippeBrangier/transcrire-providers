@@ -1,0 +1,173 @@
+{
+  "schema": 1,
+  "providers": [
+    {
+      "id": "anthropic",
+      "name": "Anthropic",
+      "description": "API Anthropic Claude (Messages).",
+      "config": "anthropic.json",
+      "icon": "icons/anthropic.png",
+      "website_url": "https://www.anthropic.com/"
+    },
+    {
+      "id": "cerebras",
+      "name": "Cerebras",
+      "description": "Inférence ultra-rapide Cerebras (compatible OpenAI).",
+      "config": "cerebras.json",
+      "icon": "icons/cerebras.png",
+      "website_url": "https://www.cerebras.ai/"
+    },
+    {
+      "id": "deepinfra",
+      "name": "DeepInfra",
+      "description": "API DeepInfra (modèles ouverts et vision).",
+      "config": "deepinfra.json",
+      "icon": "icons/deepinfra.png",
+      "website_url": "https://deepinfra.com/"
+    },
+    {
+      "id": "deepseek",
+      "name": "DeepSeek",
+      "description": "API DeepSeek (modèles de texte et raisonnement).",
+      "config": "deepseek.json",
+      "icon": "icons/deepseek.png",
+      "website_url": "https://www.deepseek.com/"
+    },
+    {
+      "id": "fireworks",
+      "name": "Fireworks AI",
+      "description": "API Fireworks AI (modèles ouverts et vision).",
+      "config": "fireworks.json",
+      "icon": "icons/fireworks.png",
+      "website_url": "https://fireworks.ai/"
+    },
+    {
+      "id": "gemini",
+      "name": "Gemini",
+      "description": "API Google Gemini.",
+      "config": "gemini.json",
+      "icon": "icons/gemini.png",
+      "website_url": "https://ai.google.dev/"
+    },
+    {
+      "id": "groq",
+      "name": "Groq",
+      "description": "Inférence rapide Groq (modèles ouverts).",
+      "config": "groq.json",
+      "icon": "icons/groq.png",
+      "website_url": "https://groq.com/"
+    },
+    {
+      "id": "infomaniak",
+      "name": "Infomaniak AI Services",
+      "description": "Services IA Infomaniak (base compatible OpenAI, URL à adapter au produit).",
+      "config": "infomaniak.json",
+      "icon": "icons/infomaniak.png",
+      "website_url": "https://www.infomaniak.com/en/hosting/ai-services"
+    },
+    {
+      "id": "minimax",
+      "name": "MiniMax",
+      "description": "API MiniMax (modèles texte et vision).",
+      "config": "minimax.json",
+      "icon": "icons/minimax.png",
+      "website_url": "https://www.minimaxi.com/en"
+    },
+    {
+      "id": "mistral",
+      "name": "Mistral AI",
+      "description": "API Mistral AI (modèles Mistral et Pixtral).",
+      "config": "mistral.json",
+      "icon": "icons/mistral.png",
+      "website_url": "https://mistral.ai/"
+    },
+    {
+      "id": "moonshot",
+      "name": "Moonshot AI / Kimi",
+      "description": "API Moonshot AI (modèles Kimi).",
+      "config": "moonshot.json",
+      "icon": "icons/moonshot.png",
+      "website_url": "https://www.moonshot.ai/"
+    },
+    {
+      "id": "ollama",
+      "name": "Ollama",
+      "description": "Serveur IA local Ollama.",
+      "config": "ollama.json",
+      "icon": "icons/ollama.png",
+      "website_url": "https://ollama.com/"
+    },
+    {
+      "id": "openai",
+      "name": "OpenAI",
+      "description": "API OpenAI (modèles GPT et vision).",
+      "config": "openai.json",
+      "icon": "icons/openai.png",
+      "website_url": "https://openai.com/"
+    },
+    {
+      "id": "opencode",
+      "name": "OpenCode",
+      "description": "API OpenCode compatible OpenAI Chat Completions.",
+      "config": "opencode.json",
+      "icon": "icons/opencode.png",
+      "website_url": "https://opencode.ai/"
+    },
+    {
+      "id": "openrouter",
+      "name": "OpenRouter",
+      "description": "Passerelle multi-fournisseurs OpenRouter.",
+      "config": "openrouter.json",
+      "icon": "icons/openrouter.png",
+      "website_url": "https://openrouter.ai/"
+    },
+    {
+      "id": "ovhcloud",
+      "name": "OVHcloud AI Endpoints",
+      "description": "AI Endpoints OVHcloud (compatible OpenAI).",
+      "config": "ovhcloud.json",
+      "icon": "icons/ovhcloud.png",
+      "website_url": "https://www.ovhcloud.com/en/public-cloud/ai-endpoints/"
+    },
+    {
+      "id": "qwen",
+      "name": "Alibaba Qwen / DashScope",
+      "description": "DashScope en mode compatible OpenAI (Qwen, Qwen-VL).",
+      "config": "qwen.json",
+      "icon": "icons/qwen.png",
+      "website_url": "https://www.alibabacloud.com/en/product/modelstudio"
+    },
+    {
+      "id": "scaleway",
+      "name": "Scaleway Generative APIs",
+      "description": "API générative Scaleway (modèles ouverts).",
+      "config": "scaleway.json",
+      "icon": "icons/scaleway.svg",
+      "website_url": "https://www.scaleway.com/en/generative-apis/"
+    },
+    {
+      "id": "together",
+      "name": "Together AI",
+      "description": "API Together AI (modèles ouverts et vision).",
+      "config": "together.json",
+      "icon": "icons/together.png",
+      "website_url": "https://www.together.ai/"
+    },
+    {
+      "id": "xai",
+      "name": "xAI",
+      "description": "API xAI (modèles Grok).",
+      "config": "xai.json",
+      "icon": "icons/xai.png",
+      "website_url": "https://x.ai/"
+    },
+    {
+      "id": "zai",
+      "name": "Z.ai (Zhipu GLM)",
+      "description": "API Z.ai / GLM (modèles texte et vision).",
+      "config": "zai.json",
+      "icon": "icons/zai.png",
+      "website_url": "https://z.ai/"
+    }
+  ]
+}

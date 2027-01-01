@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "id": "minimax",
+  "name": "MiniMax",
+  "description": "API MiniMax (modèles texte et vision).",
+  "icon": "icons/minimax.png",
+  "website_url": "https://www.minimaxi.com/en",
+  "api_keys_url": "https://platform.minimax.io/user-center/basic-information/interface-key",
+  "docs_url": "https://platform.minimax.io/docs",
+  "driver": "openai_compatible",
+  "base_url": "https://api.minimax.io/v1",
+  "endpoints": {
+    "chat": "/chat/completions",
+    "models": "/models"
+  },
+  "auth": {
+    "header": "Authorization",
+    "prefix": "Bearer ",
+    "multiple_keys": true
+  },
+  "headers": {},
+  "capabilities": {
+    "vision": true,
+    "json_mode": true,
+    "json_schema": false,
+    "reasoning": true
+  },
+  "models": [
+    {
+      "id": "MiniMax-M2",
+      "label": "MiniMax-M2"
+    },
+    {
+      "id": "MiniMax-Text-01",
+      "label": "MiniMax-Text-01"
+    },
+    {
+      "id": "MiniMax-VL-01",
+      "label": "MiniMax-VL-01"
+    }
+  ],
+  "default_models": {
+    "batch": "MiniMax-Text-01",
+    "recent": "MiniMax-Text-01",
+    "paleo": "MiniMax-VL-01",
+    "form": "MiniMax-Text-01",
+    "etranger": "MiniMax-VL-01",
+    "traduction": "MiniMax-Text-01"
+  },
+  "options": {
+    "max_tokens_field": "max_tokens",
+    "default_max_tokens": 16384,
+    "fallback_without_options": true,
+    "reasoning_parameter": "reasoning_effort"
+  },
+  "icon_source_url": "https://www.minimax.io/favicon.ico",
+  "icon_terms_url": "https://www.minimaxi.com/en"
+}

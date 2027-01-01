@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "id": "cerebras",
+  "name": "Cerebras",
+  "description": "Inférence ultra-rapide Cerebras (compatible OpenAI).",
+  "icon": "icons/cerebras.png",
+  "website_url": "https://www.cerebras.ai/",
+  "api_keys_url": "https://cloud.cerebras.ai/",
+  "docs_url": "https://inference-docs.cerebras.ai/",
+  "driver": "openai_compatible",
+  "base_url": "https://api.cerebras.ai/v1",
+  "endpoints": {
+    "chat": "/chat/completions",
+    "models": "/models"
+  },
+  "auth": {
+    "header": "Authorization",
+    "prefix": "Bearer ",
+    "multiple_keys": true
+  },
+  "headers": {},
+  "capabilities": {
+    "vision": false,
+    "json_mode": true,
+    "json_schema": true,
+    "reasoning": true
+  },
+  "models": [
+    {
+      "id": "llama-3.3-70b",
+      "label": "llama-3.3-70b"
+    },
+    {
+      "id": "qwen-3-32b",
+      "label": "qwen-3-32b"
+    },
+    {
+      "id": "gpt-oss-120b",
+      "label": "gpt-oss-120b"
+    }
+  ],
+  "default_models": {
+    "batch": "llama-3.3-70b",
+    "recent": "llama-3.3-70b",
+    "paleo": "llama-3.3-70b",
+    "form": "llama-3.3-70b",
+    "etranger": "llama-3.3-70b",
+    "traduction": "llama-3.3-70b"
+  },
+  "options": {
+    "max_tokens_field": "max_tokens",
+    "default_max_tokens": 16384,
+    "fallback_without_options": true,
+    "reasoning_parameter": "reasoning_effort"
+  },
+  "icon_source_url": "https://www.cerebras.ai/favicon.ico?favicon.0q2kfxad5h0ig.ico",
+  "icon_terms_url": "https://www.cerebras.ai/"
+}

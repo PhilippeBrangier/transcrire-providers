@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "id": "zai",
+  "name": "Z.ai (Zhipu GLM)",
+  "description": "API Z.ai / GLM (modèles texte et vision).",
+  "icon": "icons/zai.png",
+  "website_url": "https://z.ai/",
+  "api_keys_url": "https://z.ai/manage-apikey/apikey-list",
+  "docs_url": "https://docs.z.ai/",
+  "driver": "openai_compatible",
+  "base_url": "https://api.z.ai/api/paas/v4",
+  "endpoints": {
+    "chat": "/chat/completions",
+    "models": "/models"
+  },
+  "auth": {
+    "header": "Authorization",
+    "prefix": "Bearer ",
+    "multiple_keys": true
+  },
+  "headers": {},
+  "capabilities": {
+    "vision": true,
+    "json_mode": true,
+    "json_schema": false,
+    "reasoning": true
+  },
+  "models": [
+    {
+      "id": "glm-4.6",
+      "label": "glm-4.6"
+    },
+    {
+      "id": "glm-4.5v",
+      "label": "glm-4.5v"
+    },
+    {
+      "id": "glm-4.1v-thinking-flash",
+      "label": "glm-4.1v-thinking-flash"
+    }
+  ],
+  "default_models": {
+    "batch": "glm-4.6",
+    "recent": "glm-4.6",
+    "paleo": "glm-4.5v",
+    "form": "glm-4.6",
+    "etranger": "glm-4.5v",
+    "traduction": "glm-4.6"
+  },
+  "options": {
+    "max_tokens_field": "max_tokens",
+    "default_max_tokens": 16384,
+    "fallback_without_options": true,
+    "reasoning_parameter": "reasoning_effort"
+  },
+  "icon_source_url": "https://z.ai/favicon.png",
+  "icon_terms_url": "https://z.ai/"
+}

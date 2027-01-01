@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "id": "openrouter",
+  "name": "OpenRouter",
+  "description": "Passerelle multi-fournisseurs OpenRouter.",
+  "icon": "icons/openrouter.png",
+  "website_url": "https://openrouter.ai/",
+  "api_keys_url": "https://openrouter.ai/settings/keys",
+  "docs_url": "https://openrouter.ai/docs",
+  "driver": "openai_compatible",
+  "base_url": "https://openrouter.ai/api/v1",
+  "endpoints": {
+    "chat": "/chat/completions",
+    "models": "/models"
+  },
+  "auth": {
+    "header": "Authorization",
+    "prefix": "Bearer ",
+    "multiple_keys": true
+  },
+  "headers": {
+    "X-Title": "transcrire"
+  },
+  "capabilities": {
+    "vision": true,
+    "json_mode": true,
+    "json_schema": true,
+    "reasoning": true
+  },
+  "models": [
+    {
+      "id": "openai/gpt-4.1",
+      "label": "openai/gpt-4.1"
+    },
+    {
+      "id": "anthropic/claude-sonnet-4.5",
+      "label": "anthropic/claude-sonnet-4.5"
+    },
+    {
+      "id": "google/gemini-2.5-pro",
+      "label": "google/gemini-2.5-pro"
+    },
+    {
+      "id": "deepseek/deepseek-chat",
+      "label": "deepseek/deepseek-chat"
+    }
+  ],
+  "default_models": {
+    "batch": "openai/gpt-4.1-mini",
+    "recent": "openai/gpt-4.1-mini",
+    "paleo": "google/gemini-2.5-pro",
+    "form": "openai/gpt-4.1-mini",
+    "etranger": "google/gemini-2.5-pro",
+    "traduction": "openai/gpt-4.1-mini"
+  },
+  "options": {
+    "max_tokens_field": "max_tokens",
+    "default_max_tokens": 16384,
+    "fallback_without_options": true,
+    "reasoning_parameter": "reasoning_effort"
+  },
+  "icon_source_url": "https://openrouter.ai/favicon/glyph.png",
+  "icon_terms_url": "https://openrouter.ai/"
+}

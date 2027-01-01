@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "id": "together",
+  "name": "Together AI",
+  "description": "API Together AI (modèles ouverts et vision).",
+  "icon": "icons/together.png",
+  "website_url": "https://www.together.ai/",
+  "api_keys_url": "https://api.together.ai/settings/api-keys",
+  "docs_url": "https://docs.together.ai/",
+  "driver": "openai_compatible",
+  "base_url": "https://api.together.xyz/v1",
+  "endpoints": {
+    "chat": "/chat/completions",
+    "models": "/models"
+  },
+  "auth": {
+    "header": "Authorization",
+    "prefix": "Bearer ",
+    "multiple_keys": true
+  },
+  "headers": {},
+  "capabilities": {
+    "vision": true,
+    "json_mode": true,
+    "json_schema": false,
+    "reasoning": true
+  },
+  "models": [
+    {
+      "id": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+      "label": "meta-llama/Llama-4-Scout-17B-16E-Instruct"
+    },
+    {
+      "id": "Qwen/Qwen2.5-VL-72B-Instruct",
+      "label": "Qwen/Qwen2.5-VL-72B-Instruct"
+    },
+    {
+      "id": "meta-llama/Llama-3.3-70B-Instruct-Turbo",
+      "label": "meta-llama/Llama-3.3-70B-Instruct-Turbo"
+    }
+  ],
+  "default_models": {
+    "batch": "meta-llama/Llama-3.3-70B-Instruct-Turbo",
+    "recent": "meta-llama/Llama-3.3-70B-Instruct-Turbo",
+    "paleo": "Qwen/Qwen2.5-VL-72B-Instruct",
+    "form": "meta-llama/Llama-3.3-70B-Instruct-Turbo",
+    "etranger": "Qwen/Qwen2.5-VL-72B-Instruct",
+    "traduction": "meta-llama/Llama-3.3-70B-Instruct-Turbo"
+  },
+  "options": {
+    "max_tokens_field": "max_tokens",
+    "default_max_tokens": 16384,
+    "fallback_without_options": true,
+    "reasoning_parameter": "reasoning_effort"
+  },
+  "icon_source_url": "https://cdn.prod.website-files.com/69654e88dce9154b5f1206dd/699e382b218f39bfa0a115d9_favicon.png",
+  "icon_terms_url": "https://www.together.ai/"
+}
