@@ -1,5 +1,6 @@
 {
   "schema": 1,
+  "version": 1,
   "id": "scaleway",
   "name": "Scaleway Generative APIs",
   "description": "API générative Scaleway (modèles ouverts).",

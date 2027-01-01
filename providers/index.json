@@ -3,6 +3,7 @@
   "providers": [
     {
       "id": "anthropic",
+      "version": 1,
       "name": "Anthropic",
       "description": "API Anthropic Claude (Messages).",
       "config": "anthropic.json",
@@ -11,6 +12,7 @@
     },
     {
       "id": "cerebras",
+      "version": 1,
       "name": "Cerebras",
       "description": "Inférence ultra-rapide Cerebras (compatible OpenAI).",
       "config": "cerebras.json",
@@ -19,6 +21,7 @@
     },
     {
       "id": "deepinfra",
+      "version": 1,
       "name": "DeepInfra",
       "description": "API DeepInfra (modèles ouverts et vision).",
       "config": "deepinfra.json",
@@ -27,6 +30,7 @@
     },
     {
       "id": "deepseek",
+      "version": 1,
       "name": "DeepSeek",
       "description": "API DeepSeek (modèles de texte et raisonnement).",
       "config": "deepseek.json",
@@ -35,6 +39,7 @@
     },
     {
       "id": "fireworks",
+      "version": 1,
       "name": "Fireworks AI",
       "description": "API Fireworks AI (modèles ouverts et vision).",
       "config": "fireworks.json",
@@ -43,6 +48,7 @@
     },
     {
       "id": "gemini",
+      "version": 1,
       "name": "Gemini",
       "description": "API Google Gemini.",
       "config": "gemini.json",
@@ -51,6 +57,7 @@
     },
     {
       "id": "groq",
+      "version": 1,
       "name": "Groq",
       "description": "Inférence rapide Groq (modèles ouverts).",
       "config": "groq.json",
@@ -59,6 +66,7 @@
     },
     {
       "id": "infomaniak",
+      "version": 1,
       "name": "Infomaniak AI Services",
       "description": "Services IA Infomaniak (base compatible OpenAI, URL à adapter au produit).",
       "config": "infomaniak.json",
@@ -67,6 +75,7 @@
     },
     {
       "id": "minimax",
+      "version": 1,
       "name": "MiniMax",
       "description": "API MiniMax (modèles texte et vision).",
       "config": "minimax.json",
@@ -75,6 +84,7 @@
     },
     {
       "id": "mistral",
+      "version": 1,
       "name": "Mistral AI",
       "description": "API Mistral AI (modèles Mistral et Pixtral).",
       "config": "mistral.json",
@@ -83,6 +93,7 @@
     },
     {
       "id": "moonshot",
+      "version": 1,
       "name": "Moonshot AI / Kimi",
       "description": "API Moonshot AI (modèles Kimi).",
       "config": "moonshot.json",
@@ -91,6 +102,7 @@
     },
     {
       "id": "ollama",
+      "version": 1,
       "name": "Ollama",
       "description": "Serveur IA local Ollama.",
       "config": "ollama.json",
@@ -99,6 +111,7 @@
     },
     {
       "id": "openai",
+      "version": 1,
       "name": "OpenAI",
       "description": "API OpenAI (modèles GPT et vision).",
       "config": "openai.json",
@@ -107,6 +120,7 @@
     },
     {
       "id": "opencode",
+      "version": 1,
       "name": "OpenCode",
       "description": "API OpenCode compatible OpenAI Chat Completions.",
       "config": "opencode.json",
@@ -115,6 +129,7 @@
     },
     {
       "id": "openrouter",
+      "version": 1,
       "name": "OpenRouter",
       "description": "Passerelle multi-fournisseurs OpenRouter.",
       "config": "openrouter.json",
@@ -123,6 +138,7 @@
     },
     {
       "id": "ovhcloud",
+      "version": 1,
       "name": "OVHcloud AI Endpoints",
       "description": "AI Endpoints OVHcloud (compatible OpenAI).",
       "config": "ovhcloud.json",
@@ -131,6 +147,7 @@
     },
     {
       "id": "qwen",
+      "version": 1,
       "name": "Alibaba Qwen / DashScope",
       "description": "DashScope en mode compatible OpenAI (Qwen, Qwen-VL).",
       "config": "qwen.json",
@@ -139,6 +156,7 @@
     },
     {
       "id": "scaleway",
+      "version": 1,
       "name": "Scaleway Generative APIs",
       "description": "API générative Scaleway (modèles ouverts).",
       "config": "scaleway.json",
@@ -147,6 +165,7 @@
     },
     {
       "id": "together",
+      "version": 1,
       "name": "Together AI",
       "description": "API Together AI (modèles ouverts et vision).",
       "config": "together.json",
@@ -155,6 +174,7 @@
     },
     {
       "id": "xai",
+      "version": 1,
       "name": "xAI",
       "description": "API xAI (modèles Grok).",
       "config": "xai.json",
@@ -163,6 +183,7 @@
     },
     {
       "id": "zai",
+      "version": 1,
       "name": "Z.ai (Zhipu GLM)",
       "description": "API Z.ai / GLM (modèles texte et vision).",
       "config": "zai.json",

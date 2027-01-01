@@ -1,5 +1,6 @@
 {
   "schema": 1,
+  "version": 1,
   "id": "infomaniak",
   "name": "Infomaniak AI Services",
   "description": "Services IA Infomaniak (base compatible OpenAI, URL à adapter au produit).",

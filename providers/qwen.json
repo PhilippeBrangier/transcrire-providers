@@ -1,5 +1,6 @@
 {
   "schema": 1,
+  "version": 1,
   "id": "qwen",
   "name": "Alibaba Qwen / DashScope",
   "description": "DashScope en mode compatible OpenAI (Qwen, Qwen-VL).",

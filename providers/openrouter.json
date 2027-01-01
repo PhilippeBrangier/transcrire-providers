@@ -1,5 +1,6 @@
 {
   "schema": 1,
+  "version": 1,
   "id": "openrouter",
   "name": "OpenRouter",
   "description": "Passerelle multi-fournisseurs OpenRouter.",

@@ -39,6 +39,20 @@ Chaque définition `providers/<id>.json` décrit le pilote générique à utilis
 4. Vérifier que les chemins relatifs sont valides et qu’aucune clé API n’apparaît.
 5. Commiter et pousser sur la branche `main`.
 
+## Versionnement des fournisseurs
+
+Chaque définition et chaque entrée de l’index portent un numéro de version entier :
+
+```json
+"version": 1
+```
+
+- `schema` décrit le format du JSON ; il ne change qu’en cas d’évolution incompatible du schéma.
+- `version` identifie la révision du contenu du fournisseur (modèles, valeurs par défaut, réglages, description, icône, etc.).
+- Toute modification d’un fournisseur ou de son icône doit incrémenter `version` **à la fois** dans `providers/<id>.json` et dans son entrée de `providers/index.json`.
+- Les deux valeurs doivent être identiques ; l’application refuse une définition dont la version diffère de celle de l’index.
+- L’application ne télécharge une mise à jour que si la version de l’index est supérieure à la version locale ; un fournisseur déjà à jour affiche **À jour**.
+
 ## Icônes et marques
 
 Les icônes appartiennent à leurs fournisseurs respectifs et sont utilisées uniquement pour identifier les services dans l’application. Chaque définition contient les champs `icon_source_url` et `icon_terms_url` permettant de retrouver la source et les conditions d’utilisation de la marque. Si un fournisseur demande le retrait de son icône, elle pourra être remplacée ou supprimée.

@@ -1,5 +1,6 @@
 {
   "schema": 1,
+  "version": 1,
   "id": "zai",
   "name": "Z.ai (Zhipu GLM)",
   "description": "API Z.ai / GLM (modèles texte et vision).",

@@ -1,5 +1,6 @@
 {
   "schema": 1,
+  "version": 1,
   "id": "together",
   "name": "Together AI",
   "description": "API Together AI (modèles ouverts et vision).",

@@ -1,5 +1,6 @@
 {
   "schema": 1,
+  "version": 1,
   "id": "deepseek",
   "name": "DeepSeek",
   "description": "API DeepSeek (modèles de texte et raisonnement).",
