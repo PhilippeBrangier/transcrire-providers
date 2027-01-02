@@ -25,7 +25,8 @@ providers/
 └── icons/              # icônes référencées par les définitions
 exports/
 ├── index.json          # liste des profils d'export du catalogue
-└── <id>.json           # profil d'export GEDCOM
+├── <id>.json           # profil d'export GEDCOM
+└── icons/              # icônes SVG/PNG des profils d'export
 .github/
 ├── scripts/
 │   └── build_exports_index.py   # validation et régénération de exports/index.json
@@ -69,16 +70,17 @@ Chaque entrée de `exports/index.json` contient :
 - `nom`, `groupe`, `description` : libellés affichés dans l'application ;
 - `version` : version entière du profil (à incrémenter à chaque modification) ;
 - `auteur`, `reference`, `teste_avec`, `date_maj` : métadonnées facultatives ;
+- `icon` : chemin relatif d'une icône dans `exports/icons/` (SVG, PNG, JPG ou WebP), téléchargée et mise en cache par l'application ;
 - `fichier` : chemin relatif au dossier `exports/` (généralement `<id>.json`) ;
 - `sha256` : empreinte SHA-256 des octets exacts du fichier de profil, vérifiée par l'application avant installation.
 
-Chaque fichier `exports/<id>.json` reprend le schéma des profils de l'application : `id`, `nom`, `groupe`, `description`, `version_profil`, `auteur`, `reference`, `teste_avec`, `commentaire`, `date_maj`, `version_gedcom`, `variante`, `encodage`, `bom`, `fin_ligne`, `longueur_ligne`, `conc`, `notes`, `medias`, `dossier_medias`, `gedzip`, `tri_entites`, `extensions`, `tag_schema`, `marc_vers_marr`, `destination`, `langue`, `emetteur`, `emetteur_nom`, `format_chemins_medias`, `media_prefix`, `media_suffix`, `separateur_notes`, `normalisation_ids7`.
+Chaque fichier `exports/<id>.json` reprend le schéma des profils de l'application : `id`, `nom`, `groupe`, `description`, `version_profil`, `auteur`, `reference`, `teste_avec`, `commentaire`, `date_maj`, `icon`, `version_gedcom`, `variante`, `encodage`, `bom`, `fin_ligne`, `longueur_ligne`, `conc`, `notes`, `medias`, `dossier_medias`, `gedzip`, `tri_entites`, `extensions`, `tag_schema`, `marc_vers_marr`, `destination`, `langue`, `emetteur`, `emetteur_nom`, `format_chemins_medias`, `media_prefix`, `media_suffix`, `separateur_notes`, `normalisation_ids7`.
 
 ### Proposer ou modifier un profil d'export
 
 1. Dans Transcrire, onglet **5 Exporter**, sélectionner un profil, ajuster les **Options avancées**, puis **Enregistrer le profil**.
 2. Copier le JSON produit depuis `transcrire_data\profils_export\<id>.json` vers `exports/<id>.json` dans ce dépôt.
-3. Renseigner les métadonnées : `version_profil` (entier ≥ 1, à incrémenter en cas de modification), `auteur`, `reference`, `teste_avec`, `commentaire`, `date_maj`.
+3. Renseigner les métadonnées : `version_profil` (entier ≥ 1, à incrémenter en cas de modification), `auteur`, `reference`, `teste_avec`, `commentaire`, `date_maj`, `icon` (chemin relatif dans `exports/icons/`, icône à ajouter si nouvelle).
 4. Régénérer l'index :
    ```bash
    python3 .github/scripts/build_exports_index.py

@@ -54,6 +54,17 @@ def validate_profile(path: Path, data: dict) -> list[str]:
     version = data.get("version_profil", 1)
     if not isinstance(version, int) or isinstance(version, bool) or version < 1:
         errors.append(f"version_profil invalide : {version!r}")
+    icon = data.get("icon", "")
+    if not isinstance(icon, str):
+        errors.append("icon doit être une chaîne")
+    elif icon:
+        icon_rel = icon.replace("\\", "/")
+        if icon_rel.startswith("/") or ".." in icon_rel.split("/"):
+            errors.append(f"chemin d'icône invalide : {icon!r}")
+        elif Path(icon_rel).suffix.lower() not in {".svg", ".png", ".jpg", ".jpeg", ".webp"}:
+            errors.append(f"extension d'icône non prise en charge : {icon!r}")
+        elif not (EXPORTS / icon_rel).is_file():
+            errors.append(f"icône introuvable : {icon!r}")
     return errors
 
 
@@ -94,6 +105,7 @@ def build_index() -> tuple[dict, list[str]]:
             "reference": data.get("reference", ""),
             "teste_avec": data.get("teste_avec", ""),
             "date_maj": data.get("date_maj", ""),
+            "icon": data.get("icon", ""),
         })
     profiles.sort(key=lambda p: p["id"])
     old_updated = ""

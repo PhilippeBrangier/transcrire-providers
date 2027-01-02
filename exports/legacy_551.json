@@ -19,5 +19,6 @@
   "tag_schema": false,
   "destination": "Legacy",
   "version_profil": 1,
-  "auteur": "Transcrire"
+  "auteur": "Transcrire",
+  "icon": "icons/legacyfamilytree.svg"
 }

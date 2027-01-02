@@ -18,5 +18,6 @@
   "extensions": "conserver",
   "tag_schema": false,
   "version_profil": 1,
-  "auteur": "Transcrire"
+  "auteur": "Transcrire",
+  "icon": "icons/autres.svg"
 }
