@@ -10,11 +10,11 @@
       "version": 1,
       "auteur": "Transcrire",
       "fichier": "aldfaer_551.json",
-      "sha256": "d6b8e4561f369c822e6c88f73a5200f41bc34f2654eae571ead39833dc23a31e",
+      "sha256": "58bc7575ff279d9492d6707030dfcc10fbf06ff4450bf1400d37b42fdfa1ea37",
       "reference": "",
       "teste_avec": "",
       "date_maj": "",
-      "icon": "icons/aldfaer.svg"
+      "icon": "icons/aldfaer.png"
     },
     {
       "id": "ancestris_55",
@@ -24,11 +24,11 @@
       "version": 1,
       "auteur": "Transcrire",
       "fichier": "ancestris_55.json",
-      "sha256": "f95d36d5b791700874544f92f1f8c6352459531df3a05102c969e72a3acdae7f",
+      "sha256": "3e13391393b4cdeb71dfebf9b59d0da41bae2416770bf1adb478676084998c5e",
       "reference": "",
       "teste_avec": "",
       "date_maj": "",
-      "icon": "icons/ancestris.svg"
+      "icon": "icons/ancestris.png"
     },
     {
       "id": "ancestris_551",
@@ -38,11 +38,11 @@
       "version": 1,
       "auteur": "Transcrire",
       "fichier": "ancestris_551.json",
-      "sha256": "5766004a5bf0de02702985b2743e39ba4dfe1bae6dc159e98ca5f78d91fda1c3",
+      "sha256": "996db5c1545ba38d2caa05a42c49043294c6804e4a2b95cc3bde8e7b96aa06f5",
       "reference": "",
       "teste_avec": "",
       "date_maj": "",
-      "icon": "icons/ancestris.svg"
+      "icon": "icons/ancestris.png"
     },
     {
       "id": "ancestris_7",
@@ -52,11 +52,11 @@
       "version": 1,
       "auteur": "Transcrire",
       "fichier": "ancestris_7.json",
-      "sha256": "53ad46453e6b944360acfc0e2bc16623557bbcc6f425b20fb964462ec8b82fb2",
+      "sha256": "8e69a658999eba16ac4d4f48199e645e5c6fc94411759dbc2e2e109b32dc8cbd",
       "reference": "",
       "teste_avec": "",
       "date_maj": "",
-      "icon": "icons/ancestris.svg"
+      "icon": "icons/ancestris.png"
     },
     {
       "id": "ancestry_551",
@@ -66,11 +66,11 @@
       "version": 1,
       "auteur": "Transcrire",
       "fichier": "ancestry_551.json",
-      "sha256": "51f2511f449b2a4668789d3e2ac675ce2fcd7ecbb14138eaf2fb3e245d987923",
+      "sha256": "b056e3a593c4188b5730c7d06226637f15659e43ba2ed9ab0c7d12304a592475",
       "reference": "",
       "teste_avec": "",
       "date_maj": "",
-      "icon": "icons/ancestry.svg"
+      "icon": "icons/ancestry.png"
     },
     {
       "id": "elie_551",
@@ -80,11 +80,11 @@
       "version": 1,
       "auteur": "Transcrire",
       "fichier": "elie_551.json",
-      "sha256": "1c780ffd2630e2c8dad03e200a7cb5e43b4740e708a7e43c8de70d7abdae805a",
+      "sha256": "b22151f5ce1f94cc624863e2dc2c8233fffd1adbaf3732fccb5c4c56d7f6453b",
       "reference": "",
       "teste_avec": "",
       "date_maj": "",
-      "icon": "icons/elie.svg"
+      "icon": "icons/elie.png"
     },
     {
       "id": "familyhistorian_7",
@@ -94,11 +94,11 @@
       "version": 1,
       "auteur": "Transcrire",
       "fichier": "familyhistorian_7.json",
-      "sha256": "67b94cc086346ba759ffab8cfb62d7ade2c26d633841783623b0e2e02e52871b",
+      "sha256": "631e51717c04014bff5e8adb738f574b6cfec0cb1fbc4e0b03e22b723e43b593",
       "reference": "",
       "teste_avec": "",
       "date_maj": "",
-      "icon": "icons/familyhistorian.svg"
+      "icon": "icons/familyhistorian.png"
     },
     {
       "id": "filae_551",
@@ -108,11 +108,11 @@
       "version": 1,
       "auteur": "Transcrire",
       "fichier": "filae_551.json",
-      "sha256": "c2fc2cf999ba9afead163d0af2181437f531b7ee2978862b1245573d23e3ab42",
+      "sha256": "95d4408bffabc96b925bead1eb273322bcdcc06031f4a01f33a1de0b331f309d",
       "reference": "",
       "teste_avec": "",
       "date_maj": "",
-      "icon": "icons/filae.svg"
+      "icon": "icons/filae.png"
     },
     {
       "id": "ftm_551",
@@ -122,11 +122,11 @@
       "version": 1,
       "auteur": "Transcrire",
       "fichier": "ftm_551.json",
-      "sha256": "df1e558b462dc1d66d1871697289d4d48342b3d69830403a8ec3a21455e88342",
+      "sha256": "34adbba0540f2d1cfe7d2e0d66c5d454c75f918946b0fa1accc12fca3bd910f6",
       "reference": "",
       "teste_avec": "",
       "date_maj": "",
-      "icon": "icons/familytreemaker.svg"
+      "icon": "icons/familytreemaker.png"
     },
     {
       "id": "gedcom_55",
@@ -192,11 +192,11 @@
       "version": 1,
       "auteur": "Transcrire",
       "fichier": "gedzip_7.json",
-      "sha256": "ed8489ca9ce0b37a4b12a1df5523c8e081e12e695f22822d6e854d248c894920",
+      "sha256": "a5adff41633b5da5c73a4c1775c7e78aec14fc50669d917667d0a512f3259a76",
       "reference": "",
       "teste_avec": "",
       "date_maj": "",
-      "icon": "icons/ancestris.svg"
+      "icon": "icons/ancestris.png"
     },
     {
       "id": "genealogieonline",
@@ -220,11 +220,11 @@
       "version": 1,
       "auteur": "Transcrire",
       "fichier": "geneanet.json",
-      "sha256": "79636accb49f4578a82254d1ab98e035b85449ca3dadcfc2df26282045480d8b",
+      "sha256": "8b815bde616d0953509146cc5bd81ce39ec207136d504c2f61867cc31cae2561",
       "reference": "",
       "teste_avec": "",
       "date_maj": "",
-      "icon": "icons/geneanet.svg"
+      "icon": "icons/geneanet.png"
     },
     {
       "id": "geneatique_551",
@@ -234,11 +234,11 @@
       "version": 1,
       "auteur": "Transcrire",
       "fichier": "geneatique_551.json",
-      "sha256": "e6b99858a97adeb84d2c09d6d1d9f31539ce5e26ffdbba67a01b78247a11db22",
+      "sha256": "4efa0f553ec3d5c0fcfcb3c33c311341f5781eb0a3a26371c4cfd26403dcd0c4",
       "reference": "",
       "teste_avec": "",
       "date_maj": "",
-      "icon": "icons/defaut.svg"
+      "icon": "icons/geneatique.png"
     },
     {
       "id": "geneatique_7",
@@ -248,11 +248,11 @@
       "version": 1,
       "auteur": "Transcrire",
       "fichier": "geneatique_7.json",
-      "sha256": "686a7844b26517343ccf034e81bec16be5bfaf64b90c27666defe1718cf28bc8",
+      "sha256": "55a87573926b5c93594eb5b00183f6578aae898aa2d3a276ef5936ad81d3e3dd",
       "reference": "",
       "teste_avec": "",
       "date_maj": "",
-      "icon": "icons/defaut.svg"
+      "icon": "icons/geneatique.png"
     },
     {
       "id": "gramps_551",
@@ -276,11 +276,11 @@
       "version": 1,
       "auteur": "Transcrire",
       "fichier": "heredis_551.json",
-      "sha256": "0f7c5754b8fe291c2c67bb83f2d1d487aba9ec14018c0e1376b946dbcd1acfc4",
+      "sha256": "c8c3658dcfd1f7b049a3c5f7f6b52f5daeecab1fde3753076168210596962582",
       "reference": "",
       "teste_avec": "",
       "date_maj": "",
-      "icon": "icons/heredis.svg"
+      "icon": "icons/heredis.png"
     },
     {
       "id": "heredis_gedzip_7",
@@ -290,11 +290,11 @@
       "version": 1,
       "auteur": "Transcrire",
       "fichier": "heredis_gedzip_7.json",
-      "sha256": "5638062e703c70f8068ec1ded4fbcae7e9750221dbdd1a4f504be843ef0eedca",
+      "sha256": "3f86e3689324065ff2f937709a5d02b18fe07c08f7a9f81261934cc935b4a023",
       "reference": "",
       "teste_avec": "",
       "date_maj": "",
-      "icon": "icons/heredis.svg"
+      "icon": "icons/heredis.png"
     },
     {
       "id": "legacy_551",
@@ -304,11 +304,11 @@
       "version": 1,
       "auteur": "Transcrire",
       "fichier": "legacy_551.json",
-      "sha256": "57f25c4897c4eb11d99a7cb2d03fbd2c5440df51828aca849f56dae72e9ae276",
+      "sha256": "99934c4efe989dee398adba80c4d1f343a83e9bbd8091efd6c8b0f4ac110f34c",
       "reference": "",
       "teste_avec": "",
       "date_maj": "",
-      "icon": "icons/legacyfamilytree.svg"
+      "icon": "icons/legacyfamilytree.png"
     },
     {
       "id": "macfamilytree_7",
@@ -318,11 +318,11 @@
       "version": 1,
       "auteur": "Transcrire",
       "fichier": "macfamilytree_7.json",
-      "sha256": "d73b5fe6619cf571066537afaa6eda59504c6dad250bf06be06edb5cfdf83349",
+      "sha256": "173f94d112904e292a1b09747434dc493129d2b366a417d9dcf39b37d57589b8",
       "reference": "",
       "teste_avec": "",
       "date_maj": "",
-      "icon": "icons/macfamilytree.svg"
+      "icon": "icons/macfamilytree.png"
     },
     {
       "id": "myheritage_551",
@@ -332,11 +332,11 @@
       "version": 1,
       "auteur": "Transcrire",
       "fichier": "myheritage_551.json",
-      "sha256": "52a4046a6d7b28c48b83cfc42299a66bdcedb9471f36bbeb198b3727d352d734",
+      "sha256": "17884f60b8dcb6ba5dfa58171f5a67028a51465401f7a7f65c869f84a2bb2d21",
       "reference": "",
       "teste_avec": "",
       "date_maj": "",
-      "icon": "icons/myheritage.svg"
+      "icon": "icons/myheritage.png"
     },
     {
       "id": "reunion_7",
@@ -346,11 +346,11 @@
       "version": 1,
       "auteur": "Transcrire",
       "fichier": "reunion_7.json",
-      "sha256": "01bedfb699f72d8385fef54226b9d110e1c6ab9675796882535ca97244bbcabf",
+      "sha256": "e1d36ad73af6c2566c6a0efce7f13773dd874e361d48e9732d95f3bc02e69f0b",
       "reference": "",
       "teste_avec": "",
       "date_maj": "",
-      "icon": "icons/reunion.svg"
+      "icon": "icons/reunion.png"
     },
     {
       "id": "reunion_gedzip_7",
@@ -360,11 +360,11 @@
       "version": 1,
       "auteur": "Transcrire",
       "fichier": "reunion_gedzip_7.json",
-      "sha256": "0ba8030e934180875b0833c70e66ddbceefd6deeca917ede9be2b62408dd536c",
+      "sha256": "82184893948573e35a49a2a7421ddb04abb284b55c5b0594bd2939bcba6bb09e",
       "reference": "",
       "teste_avec": "",
       "date_maj": "",
-      "icon": "icons/reunion.svg"
+      "icon": "icons/reunion.png"
     },
     {
       "id": "rootsmagic_551",
@@ -374,11 +374,11 @@
       "version": 1,
       "auteur": "Transcrire",
       "fichier": "rootsmagic_551.json",
-      "sha256": "e55a47a32fafa7f317d21865f17f165d9323b74345f95db671b135a4b82b4ba8",
+      "sha256": "922309ac8d22b18d24a8c0b224a61c313dc7950fbab559d42fcca921a18728c9",
       "reference": "",
       "teste_avec": "",
       "date_maj": "",
-      "icon": "icons/rootsmagic.svg"
+      "icon": "icons/rootsmagic.png"
     }
   ]
 }

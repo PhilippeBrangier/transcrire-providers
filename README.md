@@ -97,6 +97,8 @@ L'application stocke les profils téléchargés dans `transcrire_data\profils_ex
 
 Les icônes appartiennent à leurs fournisseurs respectifs et sont utilisées uniquement pour identifier les services dans l'application. Chaque définition de fournisseur contient les champs `icon_source_url` et `icon_terms_url` permettant de retrouver la source et les conditions d'utilisation de la marque. Si un fournisseur demande le retrait de son icône, elle pourra être remplacée ou supprimée.
 
+Pour les profils d'export, `exports/icons/` contient les icônes/logos officiels des logiciels de généalogie concernés (récupérés depuis leurs sites ou leurs applications), utilisées uniquement pour identifier chaque logiciel dans Transcrire. L'icône générique `exports/icons/autres.svg` et l'icône par défaut `exports/icons/defaut.svg` proviennent de Bootstrap Icons (licence MIT, voir `exports/icons/LICENSE-bootstrap-icons.txt`). Si un éditeur demande le retrait de son icône, elle pourra être remplacée ou supprimée.
+
 ## Licence
 
 Les définitions JSON et les profils d'export de ce dépôt sont distribués sous licence **GPL-3.0-or-later**. Voir le fichier `LICENSE`. Les icônes et marques tierces restent la propriété de leurs détenteurs respectifs.
