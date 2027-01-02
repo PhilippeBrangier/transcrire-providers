@@ -1,0 +1,23 @@
+{
+  "id": "macfamilytree_7",
+  "nom": "MacFamilyTree — GEDCOM 7.0 (UTF-8)",
+  "groupe": "MacFamilyTree",
+  "description": "Preset MacFamilyTree : GEDCOM 7.0 UTF-8 sans BOM, SCHMA, notes séparées, médias par liens.",
+  "version_gedcom": "7.0",
+  "variante": "standard",
+  "encodage": "UTF-8",
+  "bom": false,
+  "fin_ligne": "CRLF",
+  "longueur_ligne": 246,
+  "conc": false,
+  "notes": "separate",
+  "medias": "liens",
+  "dossier_medias": "medias",
+  "gedzip": false,
+  "tri_entites": false,
+  "extensions": "conserver",
+  "tag_schema": true,
+  "destination": "MacFamilyTree",
+  "version_profil": 1,
+  "auteur": "Transcrire"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "geneatique_551",
+  "nom": "Généatique — GEDCOM 5.5.1 (UTF-8)",
+  "groupe": "Généatique",
+  "description": "Preset Généatique : GEDCOM 5.5.1 UTF-8 avec BOM, notes séparées, médias copiés dans medias/ à côté du fichier exporté.",
+  "version_gedcom": "5.5.1",
+  "variante": "standard",
+  "encodage": "UTF-8",
+  "bom": true,
+  "fin_ligne": "CRLF",
+  "longueur_ligne": 246,
+  "conc": true,
+  "notes": "separate",
+  "medias": "copier",
+  "dossier_medias": "medias",
+  "gedzip": false,
+  "tri_entites": false,
+  "extensions": "conserver",
+  "tag_schema": false,
+  "destination": "Généatique",
+  "version_profil": 1,
+  "auteur": "Transcrire"
+}

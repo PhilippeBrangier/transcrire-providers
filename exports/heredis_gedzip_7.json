@@ -1,0 +1,23 @@
+{
+  "id": "heredis_gedzip_7",
+  "nom": "Heredis — GEDCOM 7.0 GEDZIP (.gdz)",
+  "groupe": "Heredis",
+  "description": "Preset Heredis : archive GEDZIP 7.0 (gedcom.ged + médias dans media/), notes séparées ; Heredis importe les archives GEDZIP.",
+  "version_gedcom": "7.0",
+  "variante": "standard",
+  "encodage": "UTF-8",
+  "bom": true,
+  "fin_ligne": "CRLF",
+  "longueur_ligne": 246,
+  "conc": false,
+  "notes": "separate",
+  "medias": "gedzip",
+  "dossier_medias": "media",
+  "gedzip": true,
+  "tri_entites": false,
+  "extensions": "conserver",
+  "tag_schema": true,
+  "destination": "Heredis",
+  "version_profil": 1,
+  "auteur": "Transcrire"
+}

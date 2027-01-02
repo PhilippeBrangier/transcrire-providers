@@ -1,0 +1,25 @@
+name: Valider les profils d'export
+
+on:
+  push:
+    paths:
+      - "exports/**"
+  pull_request:
+    paths:
+      - "exports/**"
+
+permissions:
+  contents: read
+
+jobs:
+  validate-exports:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Récupérer le dépôt
+        uses: actions/checkout@v4
+      - name: Installer Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Valider les profils et vérifier exports/index.json
+        run: python3 .github/scripts/build_exports_index.py --check

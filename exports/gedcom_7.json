@@ -1,0 +1,22 @@
+{
+  "id": "gedcom_7",
+  "nom": "GEDCOM 7.0 (UTF-8)",
+  "groupe": "Autres",
+  "description": "Export GEDCOM 7.0 générique et personnalisable : sans BOM par défaut, CRLF, notes séparées, médias par liens, balises inconnues conservées.",
+  "version_gedcom": "7.0",
+  "variante": "standard",
+  "encodage": "UTF-8",
+  "bom": false,
+  "fin_ligne": "CRLF",
+  "longueur_ligne": 246,
+  "conc": false,
+  "notes": "separate",
+  "medias": "liens",
+  "dossier_medias": "medias",
+  "gedzip": false,
+  "tri_entites": false,
+  "extensions": "conserver",
+  "tag_schema": true,
+  "version_profil": 1,
+  "auteur": "Transcrire"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "reunion_gedzip_7",
+  "nom": "Reunion — GEDCOM 7.0 GEDZIP (.gdz)",
+  "groupe": "Reunion",
+  "description": "Preset Reunion : archive GEDZIP 7.0 (gedcom.ged + médias dans media/), notes séparées.",
+  "version_gedcom": "7.0",
+  "variante": "standard",
+  "encodage": "UTF-8",
+  "bom": false,
+  "fin_ligne": "CRLF",
+  "longueur_ligne": 246,
+  "conc": false,
+  "notes": "separate",
+  "medias": "gedzip",
+  "dossier_medias": "media",
+  "gedzip": true,
+  "tri_entites": false,
+  "extensions": "conserver",
+  "tag_schema": true,
+  "destination": "Reunion",
+  "version_profil": 1,
+  "auteur": "Transcrire"
+}

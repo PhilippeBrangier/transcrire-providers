@@ -1,0 +1,22 @@
+{
+  "id": "gedcom_gedzip_7",
+  "nom": "GEDCOM 7.0 GEDZIP (.gdz)",
+  "groupe": "Autres",
+  "description": "Export GEDCOM 7.0 GEDZIP générique et personnalisable : archive gedcom.ged + médias dans media/, sans BOM par défaut, notes séparées, balises inconnues conservées.",
+  "version_gedcom": "7.0",
+  "variante": "standard",
+  "encodage": "UTF-8",
+  "bom": false,
+  "fin_ligne": "CRLF",
+  "longueur_ligne": 246,
+  "conc": false,
+  "notes": "separate",
+  "medias": "gedzip",
+  "dossier_medias": "media",
+  "gedzip": true,
+  "tri_entites": false,
+  "extensions": "conserver",
+  "tag_schema": true,
+  "version_profil": 1,
+  "auteur": "Transcrire"
+}
